@@ -1,0 +1,26 @@
+name: "scalar"
+category: Cryptography
+description: |-
+  Implementing my own ECC scalar multiplication is a valid move, isn't it?
+
+  author: prajnapras19
+
+connection_info: nc 13.212.9.120 9595
+
+##### DON'T CHANGE
+value: 500
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{57ddf633def2da9950277bb8c20a5fbd}
+
+tags:
+  - medium
+
+files:
+  - dist/chall.zip
+
+state: hidden
+
+version: "0.1"

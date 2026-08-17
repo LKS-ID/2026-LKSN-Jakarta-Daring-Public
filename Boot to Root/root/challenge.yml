@@ -1,0 +1,27 @@
+name: "root"
+category: Boot to Root
+description: |-
+  Escalate yourself into highest privileges
+
+  Connect vpn lewat https://fnd.idcyberskills.com/ ( download lagi file vpn )
+
+  X : Nomor Team ( bisa juga di lihat di readme )
+
+  README DIBACA
+
+  IP : 10.1.x.11
+
+##### DON'T CHANGE
+value: 250
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{2d1581bb77ea9757556085c212bdfbc3}
+
+tags:
+  - easy
+
+state: hidden
+
+version: "0.1"

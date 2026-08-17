@@ -1,0 +1,6 @@
+services:
+  soc-ws-01:
+    build: .
+    restart: always
+    ports:
+      - '19341:19341'

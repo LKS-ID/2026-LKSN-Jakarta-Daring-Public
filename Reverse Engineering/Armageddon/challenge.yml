@@ -1,0 +1,25 @@
+name: "Armageddon"
+category: Reverse Engineering
+description: |-
+  Show me your skill, champ.
+
+  author: aseng
+
+
+##### DON'T CHANGE
+value: 500
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{3nj0ying_th3_r0llingstoness_in_lks!}
+
+tags:
+  - medium
+
+files:
+  - dist/challenge.zip
+
+state: hidden
+
+version: "0.1"

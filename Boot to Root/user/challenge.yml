@@ -1,0 +1,27 @@
+name: "user"
+category: Boot to Root
+description: |-
+  Find a way in
+
+  Connect vpn lewat https://fnd.idcyberskills.com/ ( download lagi file vpn )
+
+  X : Nomor Team ( bisa juga di lihat di readme )
+
+  README DIBACA
+
+  IP : 10.1.x.11
+
+##### DON'T CHANGE
+value: 250
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{93615eaddc8e187b38bc96adae3745cf}
+
+tags:
+  - easy
+
+state: hidden
+
+version: "0.1"

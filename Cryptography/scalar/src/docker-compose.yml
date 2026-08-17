@@ -1,0 +1,7 @@
+services:
+  crypto-scalar:
+    build:
+      context: .
+    restart: always
+    ports:
+    - "9595:9999"

@@ -1,0 +1,24 @@
+name: "Formation"
+category: Reverse Engineering
+description: |-
+  This is the easiest challenge ever, champ.
+
+  author: aseng
+
+##### DON'T CHANGE
+value: 250
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{fi1r5t_st3p_to_ruSs5t_exe}
+
+tags:
+  - easy
+
+files:
+  - dist/formation.zip
+
+state: hidden
+
+version: "0.1"

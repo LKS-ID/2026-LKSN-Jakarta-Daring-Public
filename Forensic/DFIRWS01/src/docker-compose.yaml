@@ -1,0 +1,6 @@
+services:
+  dfir-ws-01:
+    build: .
+    restart: always
+    ports:
+      - '19837:19837'

@@ -1,0 +1,33 @@
+name: "DFIRWS01"
+category: Digital Forensic
+description: |-
+  A newly established company, Syntropy Labs, recently experienced a data breach incident. The organization consists of only five employees and operates within a small Active Directory environment containing a single Domain Controller and one Windows workstation. Access to the workstation is restricted to the IT team, who all use a shared account for usual activities.
+
+  On 14 July 2026 around 23:00, one of the IT employees received an email that appeared to originate from a company named CrowdStrike. The email claimed that Syntropy Labs had been selected as a beta tester for a new security solution that required no software installation. As part of the beta program, recipients were invited to provide feedback, with the first 20 participants eligible to receive a USD 150 reward. The email specifically stated that the recipient was the 13th selected participant, creating a sense of urgency.
+
+  Believing the email to be legitimate, the employee followed its instructions shown in the mail thread. As directed, the employee copied and executed the provided PowerShell command from the document without suspecting any malicious intent.
+
+  Shortly after the command was executed, the Security Operations Center (SOC) detected suspicious activity within the SIEM, including indicators consistent with a reverse shell originating from the Windows workstation. 
+
+  The SOC immediately initiated containment procedures to isolate the affected system and prevent further compromise. Once the incident was contained, forensic images and other relevant evidence were preserved and transferred to an external Digital Forensics and Incident Response (DFIR) team to investigate the attack chain and determine the extent of the compromise.
+
+  Artifact link = https://drive.google.com/file/d/1fquNQC3IIrFpYFmYnCBSXDn8UauPnYWF/view?usp=sharing
+  
+  Zip password = XxcodKd5gQAvUOan
+
+connection_info: nc 13.212.9.120 19837
+
+##### DON'T CHANGE
+value: 500
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{b1ad2373c84ce10a4346228e1b1388181fbe4a13}
+
+tags:
+  - medium
+
+state: hidden
+
+version: "0.1"

@@ -1,0 +1,6 @@
+services:
+  dfir-dc-01:
+    build: .
+    restart: always
+    ports:
+      - '21890:21890'

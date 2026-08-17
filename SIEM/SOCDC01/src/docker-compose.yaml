@@ -1,0 +1,6 @@
+services:
+  soc-dc-01:
+    build: .
+    restart: always
+    ports:
+      - '16503:16503'

@@ -1,0 +1,26 @@
+name: "ab"
+category: Cryptography
+description: |-
+  It's time to learn ECC
+
+  author: prajnapras19
+
+connection_info: nc 13.212.9.120 9999
+
+##### DON'T CHANGE
+value: 250
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{d9631d2240301f6fb}
+
+tags:
+  - easy
+
+files:
+  - dist/chall.zip
+
+state: hidden
+
+version: "0.1"
